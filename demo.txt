@@ -1,0 +1,81 @@
+# Mini Redis 演示说明
+
+## 启动服务器
+编译并运行程序：
+```
+mkdir build
+cd build
+cmake ..
+cmake --build .
+./mini_redis.exe
+```
+
+## HTTP API 测试（使用 curl）
+
+### SET 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=SET%20name%20redis"
+```
+
+### GET 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=GET%20name"
+```
+
+### SET 带过期时间
+```bash
+curl "http://localhost:8080/cmd?cmd=SET%20temp%20value%20EX%2010"
+```
+
+### DEL 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=DEL%20name"
+```
+
+### HSET 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=HSET%20user%20name%20admin%20age%2030"
+```
+
+### HGET 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=HGET%20user%20name"
+```
+
+### LPUSH 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=LPUSH%20mylist%20item1"
+curl "http://localhost:8080/cmd?cmd=LPUSH%20mylist%20item2"
+```
+
+### LRANGE 命令
+```bash
+curl "http://localhost:8080/cmd?cmd=LRANGE%20mylist%200%20-1"
+```
+
+## 命令行交互
+服务器启动后，可以直接在命令行输入命令：
+```
+SET name redis
+GET name
+HSET user age 30
+HGET user age
+LPUSH mylist item
+LRANGE mylist 0 -1
+DEL name
+exit  # 退出服务器
+```
+
+## 持久化说明
+- 所有写命令都会被记录到 aof.appendonly 文件
+- 服务器启动时会自动加载 AOF 文件中的命令
+- AOF 文件每秒会自动同步到磁盘
+
+## 支持的命令
+- SET key value [EX seconds] - 设置键值对，可选过期时间
+- GET key - 获取键值
+- DEL key - 删除键
+- HSET hash field value - 设置哈希字段
+- HGET hash field - 获取哈希字段值
+- LPUSH list value - 向左推入列表元素
+- LRANGE list start stop - 获取列表范围内的元素
