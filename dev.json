@@ -1,0 +1,36 @@
+{
+  "server": {
+    "port": 8081,
+    "debug": true,
+    "maxConnections": 100
+  },
+  "app": {
+    "version": 1.1,
+    "features": [
+      "config_load",
+      "hot_reload",
+      "type_safety",
+      "developer_tools"
+    ]
+  },
+  "database": {
+    "connection": {
+      "host": "localhost",
+      "port": 3306,
+      "username": "dev_user"
+    }
+  },
+  "logging": {
+    "level": "DEBUG",
+    "console": true,
+    "file": "dev_app.log"
+  },
+  "cache": {
+    "enabled": false
+  },
+  "dev": {
+    "profiling": true,
+    "trace": true,
+    "autoRestart": false
+  }
+}

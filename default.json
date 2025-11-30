@@ -1,0 +1,47 @@
+{
+  "server": {
+    "port": 8080,
+    "host": "localhost",
+    "debug": false,
+    "maxConnections": 1000,
+    "timeout": 30
+  },
+  "app": {
+    "name": "ConfigCenterDemo",
+    "version": 1.0,
+    "description": "A configuration center demo application",
+    "features": [
+      "config_load",
+      "hot_reload",
+      "type_safety"
+    ],
+    "author": "System"
+  },
+  "database": {
+    "connection": {
+      "host": "localhost",
+      "port": 3306,
+      "username": "root",
+      "timeout": 30
+    },
+    "pool": {
+      "minSize": 5,
+      "maxSize": 20,
+      "maxIdleTime": 60
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "app.log",
+    "console": true,
+    "rotation": {
+      "size": 10485760,
+      "keep": 7
+    }
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 3600,
+    "maxSize": 10000
+  }
+}
