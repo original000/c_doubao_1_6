@@ -1,0 +1,306 @@
+{
+  "children": [
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11ea0 (contention: d, avg wait: 175f5μs)",
+      "value": 13
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11e80 (contention: 9, avg wait: 1efabμs)",
+      "value": 9
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11ed0 (contention: f, avg wait: a142μs)",
+      "value": 15
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11ec0 (contention: 8, avg wait: c55aμs)",
+      "value": 8
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11ef0 (contention: 8, avg wait: 0μs)",
+      "value": 8
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11ee0 (contention: a, avg wait: 7c3eμs)",
+      "value": 10
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11e90 (contention: b, avg wait: 176feμs)",
+      "value": 11
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11e60 (contention: b, avg wait: 21feaμs)",
+      "value": 11
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11eb0 (contention: b, avg wait: 1caa4μs)",
+      "value": 11
+    },
+    {
+      "children": [
+        {
+          "name": "#0 atomic_flag_test_and_set_explicit [D:\\MinGW\\mingw64\\bin\\libstdc++-6.dll]",
+          "value": 1
+        },
+        {
+          "name": "#1 pthread_create_wrapper [D:\\MinGW\\mingw64\\bin\\libwinpthread-1.dll]",
+          "value": 1
+        },
+        {
+          "name": "#2 beginthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#3 endthreadex [C:\\WINDOWS\\System32\\msvcrt.dll]",
+          "value": 1
+        },
+        {
+          "name": "#4 BaseThreadInitThunk [C:\\WINDOWS\\System32\\KERNEL32.DLL]",
+          "value": 1
+        },
+        {
+          "name": "#5 RtlUserThreadStart [C:\\WINDOWS\\SYSTEM32\\ntdll.dll]",
+          "value": 1
+        }
+      ],
+      "name": "Lock@0x0xe11e70 (contention: a, avg wait: dad6μs)",
+      "value": 10
+    }
+  ],
+  "name": true,
+  "value": 0
+}
