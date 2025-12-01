@@ -1,0 +1,156 @@
+{
+  "rootState": "DoorSystem",
+  "states": [
+    {
+      "name": "DoorSystem",
+      "entry": true,
+      "exit": true,
+      "children": ["Locked", "Unlocked", "Alarmed"],
+      "transitions": [
+        {
+          "event": "SYSTEM_RESET",
+          "target": "Locked",
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "Locked",
+      "entry": true,
+      "exit": true,
+      "history": "shallow",
+      "children": ["KeyInserted", "WaitingForCode"],
+      "transitions": [
+        {
+          "event": "KEY_INSERT",
+          "target": "KeyInserted",
+          "action": true
+        },
+        {
+          "event": "CODE_ENTER",
+          "target": "WaitingForCode",
+          "action": true
+        },
+        {
+          "event": "ALARM_TRIGGER",
+          "target": "Alarmed",
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "KeyInserted",
+      "entry": true,
+      "exit": true,
+      "transitions": [
+        {
+          "event": "KEY_TURN",
+          "target": "Unlocked",
+          "action": true
+        },
+        {
+          "event": "KEY_REMOVE",
+          "target": "Locked",
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "WaitingForCode",
+      "entry": true,
+      "exit": true,
+      "transitions": [
+        {
+          "event": "CODE_CORRECT",
+          "target": "Unlocked",
+          "guard": true,
+          "action": true
+        },
+        {
+          "event": "CODE_WRONG",
+          "target": "Locked",
+          "guard": true,
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "Unlocked",
+      "entry": true,
+      "exit": true,
+      "history": "deep",
+      "children": ["DoorOpen", "DoorClosed"],
+      "transitions": [
+        {
+          "event": "DOOR_OPEN",
+          "target": "DoorOpen",
+          "action": true
+        },
+        {
+          "event": "LOCK",
+          "target": "Locked",
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "DoorOpen",
+      "entry": true,
+      "exit": true,
+      "transitions": [
+        {
+          "event": "DOOR_CLOSE",
+          "target": "DoorClosed",
+          "action": true
+        },
+        {
+          "event": "TIMEOUT",
+          "target": "Alarmed",
+          "guard": true,
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "DoorClosed",
+      "entry": true,
+      "exit": true,
+      "transitions": [
+        {
+          "event": "DOOR_OPEN",
+          "target": "DoorOpen",
+          "action": true
+        },
+        {
+          "event": "LOCK",
+          "target": "Locked",
+          "action": true
+        }
+      ]
+    },
+    {
+      "name": "Alarmed",
+      "entry": true,
+      "exit": true,
+      "transitions": [
+        {
+          "event": "KEY_TURN",
+          "target": "Unlocked",
+          "guard": true,
+          "action": true
+        },
+        {
+          "event": "CODE_CORRECT",
+          "target": "Unlocked",
+          "guard": true,
+          "action": true
+        },
+        {
+          "event": "RESET_ALARM",
+          "target": "Locked",
+          "action": true
+        }
+      ]
+    }
+  ]
+}
